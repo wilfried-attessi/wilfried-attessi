@@ -53,4 +53,4 @@ French (native) · English (fluent) — fully bilingual
 Data Analyst, BI Analyst and Junior Data Engineer roles across Canada — **available full-time from May 2027**, open to relocation.
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/wilfried-attessi) · attessinguessan072023@gmail.com
+[LinkedIn](https://www.linkedin.com/in/wilfried-attessi) · attessiw@gmail.com
