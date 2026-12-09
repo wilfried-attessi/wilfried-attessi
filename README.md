@@ -35,8 +35,8 @@ Integrated five country models into one shared application with versioned config
 **[Credit Card Customer Segmentation](https://github.com/wilfried-attessi/customer-segmentation-kmeans)** · R, k-means, PCA
 Survey answers turned into behavioural features, 3 segments validated with silhouette and ANOVA.
 
-**ATO Retail Store SQL Database** · SQL
-13 tables, 4 views, 6 triggers and 14 indexes for data integrity and reporting.
+**[ATO Retail Store SQL Database](https://github.com/wilfried-attessi/ato-retail-sql-database)** · MySQL, Python
+13 tables, 4 views, 6 triggers and 14 indexes for data integrity and reporting, with analytical SQL feeding Python.
 
 **[Sales Performance Dashboard](https://github.com/wilfried-attessi/powerbi-sales-dashboard)** · Power BI, DAX
 Star-schema model and KPI measures on ~50,000 orders and $50M in sales.
@@ -44,8 +44,11 @@ Star-schema model and KPI measures on ~50,000 orders and $50M in sales.
 **[Customer Purchase Analysis](https://github.com/wilfried-attessi/r-customer-purchase-analysis)** · R
 Multiple linear regression on 5,000 customers.
 
-**Toronto Building Permits (2000–2025)** · SQL, statistics
-210 structure types; 36-page planning analysis report.
+**[TTC Bus Delay Prediction](https://github.com/wilfried-attessi/toronto-transit-delay-prediction)** · Python, scikit-learn
+175K Toronto bus delays joined with weather data: daily delay forecast (Ridge) and severe-delay risk by route.
+
+**[Analytics Case Studies](https://github.com/wilfried-attessi/analytics-case-studies)** · Tableau, Power BI, SQL, optimisation
+Airline delay risk, retail forecasting with what-if, prescriptive models, and Toronto building permits (2000–2025).
 
 ---
 
