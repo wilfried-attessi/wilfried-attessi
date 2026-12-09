@@ -20,7 +20,7 @@ So I came to Canada to specialize. I'm now completing a **Master of Data Analyti
 
 ### 🚀 Featured projects
 
-**Canada Vigilance Adverse Reaction Analytics** · Python, pandas, Streamlit, pytest
+**[Canada Vigilance Adverse Reaction Analytics](https://github.com/wilfried-attessi/canada-vigilance-analytics)** · Python, pandas, Streamlit, pytest
 Cleaned and integrated 151,004 adverse-reaction reports, 856,399 drug records and 631,915 reaction records in a five-person team; app verified by 257 automated tests.
 
 **Credit Default Risk Analytics** · Python, logistic regression, scipy, Tableau
@@ -28,6 +28,12 @@ Cleaned and integrated 151,004 adverse-reaction reports, 856,399 drug records an
 
 **Multi-Country Macroeconomic Platform** · Python, Streamlit, GitHub Actions
 Integrated five country models into one shared application with versioned configurations, SHA-256 integrity checks and 39 automated CI checks.
+
+**[The Hidden Profitability Problem](https://github.com/wilfried-attessi/tableau-profitability-analysis)** · Tableau Prep, Tableau
+1,170 transactions: found that 1 in 3 loses money behind a healthy 15% margin, with a 100% heavy-loss hotspot and a +$6.3K retention play.
+
+**[Credit Card Customer Segmentation](https://github.com/wilfried-attessi/customer-segmentation-kmeans)** · R, k-means, PCA
+Survey answers turned into behavioural features, 3 segments validated with silhouette and ANOVA.
 
 **ATO Retail Store SQL Database** · SQL
 13 tables, 4 views, 6 triggers and 14 indexes for data integrity and reporting.
