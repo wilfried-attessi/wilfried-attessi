@@ -23,8 +23,8 @@ So I came to Canada to specialize. I'm now completing a **Master of Data Analyti
 **[Canada Vigilance Adverse Reaction Analytics](https://github.com/wilfried-attessi/canada-vigilance-analytics)** · Python, pandas, Streamlit, pytest
 Cleaned and integrated 151,004 adverse-reaction reports, 856,399 drug records and 631,915 reaction records in a five-person team; app verified by 257 automated tests.
 
-**Credit Default Risk Analytics** · Python, logistic regression, scipy, Tableau
-1.37M LendingClub loans: interpretable default model, linear-programming approval policy and historical backtest.
+**[Loan Default Risk – LendingClub](https://github.com/wilfried-attessi/lendingclub-default-risk)** · Python, scikit-learn, SciPy, Tableau
+1.36M LendingClub loans: dollars at risk by segment, hypothesis tests and a gradient-boosting default model (PR-AUC 0.43), turned into an expected-profit approval rule.
 
 **Multi-Country Macroeconomic Platform** · Python, Streamlit, GitHub Actions
 Integrated five country models into one shared application with versioned configurations, SHA-256 integrity checks and 39 automated CI checks.
