@@ -2,6 +2,8 @@
 
 ### Data Analytics · Data Engineering · Python & SQL
 
+**🌐 Portfolio: [wilfried-attessi.github.io](https://wilfried-attessi.github.io)**
+
 I started out configuring routers and monitoring network infrastructure in Abidjan, then ran my own small business for three years. Along the way I realized the part I loved most was reading the patterns in the numbers.
 
 So I came to Canada to specialize. I'm now completing a **Master of Data Analytics** at the University of Niagara Falls Canada (April 2027). I build clean, tested and reproducible data work: integrating sources, validating data quality, and turning results into dashboards and decisions.
@@ -62,4 +64,4 @@ French (native) · English (fluent) — fully bilingual
 Data Analyst, BI Analyst and Junior Data Engineer roles across Canada — **available full-time from May 2027**, open to relocation.
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/wilfried-attessi) · attessiw@gmail.com
+[Portfolio](https://wilfried-attessi.github.io) · [LinkedIn](https://www.linkedin.com/in/wilfried-attessi) · attessiw@gmail.com
