@@ -1,67 +1,35 @@
-# Hi, I'm Wilfried Attessi 👋
+# Wilfried Attessi
 
-### Data Analytics · Data Engineering · Python & SQL
+**Bilingual Data Analyst · SQL, Power BI & Python**<br>
+Ontario, Canada · English and French · Available full-time across Canada from May 2027
 
-**🌐 Portfolio: [wilfried-attessi.github.io](https://wilfried-attessi.github.io)**
+[Portfolio](https://wilfried-attessi.github.io/) · [Portfolio en français](https://wilfried-attessi.github.io/fr.html) · [Résumé](https://wilfried-attessi.github.io/Wilfried-Attessi-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/wilfried-attessi/) · [Email](mailto:attessiw@gmail.com)
 
-I started out configuring routers and monitoring network infrastructure in Abidjan, then ran my own small business for three years. Along the way I realized the part I loved most was reading the patterns in the numbers.
+I started out monitoring networks in Abidjan. Today I work on credit risk, data quality and business intelligence. At Global AI Interface, I brought five country models into one Python and Streamlit application with 39 automated checks. I’m completing a Master of Data Analytics at the University of Niagara Falls Canada, where I founded the French Club.
 
-So I came to Canada to specialize. I'm now completing a **Master of Data Analytics** at the University of Niagara Falls Canada (April 2027). I build clean, tested and reproducible data work: integrating sources, validating data quality, and turning results into dashboards and decisions.
+## Where do profitable businesses lose money?
 
----
+[![Retail profitability. Net margin 15.4 percent. 401 of 1,170 sales lines lost money. Explore the interactive dashboard.](profitability.svg)](https://wilfried-attessi.github.io/#profitability)
 
-### 🛠 What I work with
+In the East, **27 of 60 phone sales lines** lost money even though the group earned a net profit. [Filter the dashboard](https://wilfried-attessi.github.io/#profitability) or [check how I calculated the rates](https://github.com/wilfried-attessi/tableau-profitability-analysis).
 
-**Data & programming:** Python (pandas), SQL, R
-**Databases & modeling:** Relational design (tables, views, triggers, indexes), star schemas, data validation
-**Analytics & BI:** Power BI, DAX, Tableau, Streamlit, Excel
-**Engineering practices:** Git, GitHub Actions, pytest, automated testing, documentation
-**Cloud:** Google Cloud (Cloud Run, Vertex AI/Gemini, ADK)
+## Projects you can run
 
----
+| Business question | What to inspect | Tools |
+|---|---|---|
+| [Which loans carry the most risk in dollars?](https://github.com/wilfried-attessi/lendingclub-default-risk) | [Compare rates and exposure](https://github.com/wilfried-attessi/lendingclub-default-risk/blob/main/exposure.py) with a synthetic example alongside the 1.36M-loan case study. | Python · Risk analysis |
+| [Which category leads on margin?](https://github.com/wilfried-attessi/powerbi-sales-dashboard) | [Reconcile 50,000 orders](https://github.com/wilfried-attessi/powerbi-sales-dashboard/blob/main/reconcile.py) across categories, years, regions and customer segments. | Power BI · DAX · Python |
+| [How can one report turn into six rows?](https://github.com/wilfried-attessi/canada-vigilance-analytics) | [Test a one-to-many join](https://github.com/wilfried-attessi/canada-vigilance-analytics/blob/main/test_counts.py) inspired by our analysis of 151,004 reports. | Python · Data quality |
+| [Can an order push stock below zero?](https://github.com/wilfried-attessi/ato-retail-sql-database) | [Inspect the triggers](https://github.com/wilfried-attessi/ato-retail-sql-database/blob/main/inventory.sql) and test a failed checkout in memory. | SQL · SQLite · Python |
+| [Can we forecast tomorrow’s bus delays?](https://github.com/wilfried-attessi/toronto-transit-delay-prediction) | [Walk forward one day at a time](https://github.com/wilfried-attessi/toronto-transit-delay-prediction/blob/main/forecast.py) to compare Ridge with a weekly baseline. | Python · NumPy |
 
-### 🚀 Featured projects
+## More analysis
 
-**[Canada Vigilance Adverse Reaction Analytics](https://github.com/wilfried-attessi/canada-vigilance-analytics)** · Python, pandas, Streamlit, pytest
-Cleaned and integrated 151,004 adverse-reaction reports, 856,399 drug records and 631,915 reaction records in a five-person team; app verified by 257 automated tests.
+- [NYC Airbnb](https://github.com/wilfried-attessi/analytics-case-studies/tree/main/nyc-listings) · How duplicate listings and missing prices affect borough comparisons.
+- [Customer spending](https://github.com/wilfried-attessi/r-customer-purchase-analysis) · An R regression evaluated on 1,000 held-out customers.
+- [Customer segmentation](https://github.com/wilfried-attessi/customer-segmentation-kmeans) · Three exploratory groups and a discussion of their overlap.
+- [Analytics case studies](https://github.com/wilfried-attessi/analytics-case-studies) · Airline operations, retail forecasts, optimization and Toronto building permits.
 
-**[Loan Default Risk – LendingClub](https://github.com/wilfried-attessi/lendingclub-default-risk)** · Python, scikit-learn, SciPy, Tableau
-1.36M LendingClub loans: dollars at risk by segment, hypothesis tests and a gradient-boosting default model (PR-AUC 0.43), turned into an expected-profit approval rule.
+**Credentials** · Google Cloud Advanced Skill Badge in multi-agent architectures · CCNA 1 · ICDL
 
-**Multi-Country Macroeconomic Platform** · Python, Streamlit, GitHub Actions
-Integrated five country models into one shared application with versioned configurations, SHA-256 integrity checks and 39 automated CI checks.
-
-**[The Hidden Profitability Problem](https://github.com/wilfried-attessi/tableau-profitability-analysis)** · Tableau Prep, Tableau
-1,170 transactions: found that 1 in 3 loses money behind a healthy 15% margin, with a 100% heavy-loss hotspot and a +$6.3K retention play.
-
-**[Credit Card Customer Segmentation](https://github.com/wilfried-attessi/customer-segmentation-kmeans)** · R, k-means, PCA
-Survey answers turned into behavioural features, 3 segments validated with silhouette and ANOVA.
-
-**[ATO Retail Store SQL Database](https://github.com/wilfried-attessi/ato-retail-sql-database)** · MySQL, Python
-13 tables, 4 views, 6 triggers and 14 indexes for data integrity and reporting, with analytical SQL feeding Python.
-
-**[Sales Performance Dashboard](https://github.com/wilfried-attessi/powerbi-sales-dashboard)** · Power BI, DAX
-Star-schema model and KPI measures on ~50,000 orders and $50M in sales.
-
-**[Customer Purchase Analysis](https://github.com/wilfried-attessi/r-customer-purchase-analysis)** · R
-Multiple linear regression on 5,000 customers.
-
-**[TTC Bus Delay Prediction](https://github.com/wilfried-attessi/toronto-transit-delay-prediction)** · Python, scikit-learn
-175K Toronto bus delays joined with weather data: daily delay forecast (Ridge) and severe-delay risk by route.
-
-**[Analytics Case Studies](https://github.com/wilfried-attessi/analytics-case-studies)** · Tableau, Power BI, SQL, optimisation
-Airline delay risk, retail forecasting with what-if, prescriptive models, and Toronto building permits (2000–2025).
-
----
-
-### 🏅 Credentials
-Google Cloud — Deploy Multi-Agent Architectures (Advanced Skill Badge, 2026) · CCNA 1 · ICDL
-
-### 🌍 Languages
-French (native) · English (fluent) — fully bilingual
-
-### 🎯 Looking for
-Data Analyst, BI Analyst and Junior Data Engineer roles across Canada — **available full-time from May 2027**, open to relocation.
-
-### 📫 Connect
-[Portfolio](https://wilfried-attessi.github.io) · [LinkedIn](https://www.linkedin.com/in/wilfried-attessi) · attessiw@gmail.com
+I’m looking for Data Analyst, BI Analyst and Junior Data Engineer roles. [Get in touch](mailto:attessiw@gmail.com).
